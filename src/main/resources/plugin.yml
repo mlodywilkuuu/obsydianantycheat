@@ -1,5 +1,5 @@
 name: OBSIDIAN
-version: 0.1.0-SNAPSHOT
+version: 1.0.0
 main: studio.silentmountain.obsidian.ObsidianAntiCheat
 author: Silent Mountain
 description: Minecraft AntiCheat focused on reliable detection.
@@ -7,7 +7,7 @@ website: https://github.com/mlodywilkuuu/obsydianantycheat
 commands:
   obsidian:
     description: Main OBSIDIAN command.
-    usage: /obsidian <help|status|reload>
+    usage: /obsidian help
     aliases: [ob]
 permissions:
   obsidian.admin:
