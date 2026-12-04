@@ -1,88 +1,69 @@
-# 🟣 OBSIDIAN
+# OBSIDIAN
 
-### ADVANCED MINECRAFT ANTICHEAT
+**A Minecraft AntiCheat project by Silent Mountain.**
 
-*Intelligent protection for fair Minecraft gameplay.*
+OBSIDIAN is a Spigot-focused AntiCheat project built around configurable checks, staff alerts and conservative detection logic.
 
-**Created and developed by [Silent Mountain](https://www.instagram.com/silentmountainstudio/).**
+## Version 1.0.0
 
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-8B5CF6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge&logo=minecraft&logoColor=white)
-![Type](https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge)
+This initial code release includes the plugin foundation, staff alerts, violation tracking and an alert-only KillAura heuristic. It does not automatically kick or ban players.
 
----
+## Features
 
-## ✦ About OBSIDIAN
+- Spigot plugin entry point and Maven build.
+- Commands: /obsidian help, /obsidian status, /obsidian alerts, /obsidian reload.
+- Configurable staff alerts.
+- Violation-level tracking.
+- Initial KillAura heuristic: repeated hits against multiple distinct entities in one server tick.
+- No automatic punishments.
 
-**OBSIDIAN** is a Minecraft AntiCheat project created and developed by **[Silent Mountain](https://www.instagram.com/silentmountainstudio/)**. The project focuses on identifying suspicious player behaviour and protecting multiplayer servers.
+## Compatibility
 
-Built with **performance, reliability, and detection accuracy** in mind, OBSIDIAN aims to help server administrators maintain fair gameplay.
+The project currently compiles against the Spigot API **1.8.8** and targets Java 8 bytecode. This is a compatibility starting point, not a guarantee of support for every Minecraft version. Test on each target server version before production use.
 
-## ⚔️ Planned Detection Systems
+## Build
 
-| Detection | Description |
-|:---|:---|
-| `KillAura` | Suspicious combat behaviour |
-| `Reach` | Abnormal attack distance |
-| `Fly` | Unauthorized flight |
-| `Speed` | Abnormal movement speed |
-| `AutoClicker` | Suspicious clicking patterns |
-| `NoFall` | Suspicious fall-damage behaviour |
-| `Scaffold` | Automated block placement |
-| `Velocity` | Suspicious knockback behaviour |
-| `Jesus` | Unauthorized movement on liquids |
-| `Timer` | Abnormal game timing |
+Requirements: JDK 8 or newer and Maven 3.8+.
 
-> **Note:** These are planned checks. Not all features are implemented yet.
+    mvn clean package
 
-## 🛡️ Project Goals
+The plugin JAR will be generated in target/OBSIDIAN-1.0.0.jar.
 
-- 🎯 Accurate detection with fewer false positives.
-- ⚡ Efficient performance and low server overhead.
-- ⚙️ Flexible configuration for administrators.
-- 🔔 Clear alerts for server staff.
-- 🔧 Continuous development and improvement.
+## Installation
 
-## 🚧 Development Status
+1. Build the project.
+2. Copy target/OBSIDIAN-1.0.0.jar into the server's plugins directory.
+3. Start the Spigot server.
+4. Configure plugins/OBSIDIAN/config.yml.
+5. Grant staff the obsidian.alerts permission.
 
-![Development](https://img.shields.io/badge/BUILD-EARLY_DEVELOPMENT-8B5CF6?style=flat-square)
+## Commands
 
-OBSIDIAN is currently under development.
+| Command | Description |
+| --- | --- |
+| /obsidian help | Show available commands |
+| /obsidian status | Show plugin and check status |
+| /obsidian alerts | Toggle your staff alerts |
+| /obsidian reload | Reload configuration (admin) |
 
-Supported Minecraft versions, server software, installation instructions, commands, and permissions will be announced once confirmed.
+## Permissions
 
-## 📦 Latest Version
+| Permission | Default | Description |
+| --- | --- | --- |
+| obsidian.admin | OP | Reload configuration |
+| obsidian.alerts | OP | Receive and toggle alerts |
 
-[![Latest Release](https://img.shields.io/github/v/release/mlodywilkuuu/obsydianantycheat?style=for-the-badge&color=8B5CF6&label=LATEST%20VERSION)](https://github.com/mlodywilkuuu/obsydianantycheat/releases/latest)
+## Detection notes
 
-**[⬇️ Download the latest version](https://github.com/mlodywilkuuu/obsydianantycheat/releases/latest)**
+The initial KillAura check is a heuristic, not definitive proof of cheating. It reports repeated bursts of hits against several distinct entities within one server tick. Custom combat plugins, server lag, and unusual gameplay can affect results. Staff should review alerts before taking action.
 
-[View all versions and release notes](https://github.com/mlodywilkuuu/obsydianantycheat/releases)
+No automatic punishments are implemented.
 
-The badge and download link automatically point to the newest published GitHub Release.
+## Developer
 
-## 🌐 Official Socials
+Created and developed by **Silent Mountain**.
 
-Follow OBSIDIAN and Silent Mountain for updates, announcements, previews, and release news.
-
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW_US-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/silentmountainstudio/)
-
-[![Facebook](https://img.shields.io/badge/FACEBOOK-FOLLOW_US-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL)
-
-[![Discord](https://img.shields.io/badge/DISCORD-JOIN_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/St2nCmn7VT)
-
-## 🤝 Feedback & Contributions
-
-Have an idea or found a problem?
-
-Open a [GitHub Issue](https://github.com/mlodywilkuuu/obsydianantycheat/issues) and share your feedback. Suggestions and contributions are welcome.
-
-## 📄 License
-
-License information will be published once finalized.
-
----
-
-**OBSIDIAN** is a project by [Silent Mountain](https://www.instagram.com/silentmountainstudio/).
-
-*OBSIDIAN · Minecraft AntiCheat · 2026*
+- [GitHub](https://github.com/mlodywilkuuu/obsydianantycheat)
+- [Facebook](https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL)
+- [Instagram](https://www.instagram.com/silentmountainstudio/)
+- [Discord](https://discord.gg/St2nCmn7VT)
