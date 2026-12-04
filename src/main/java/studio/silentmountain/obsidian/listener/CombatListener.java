@@ -17,7 +17,7 @@ public final class CombatListener implements Listener {
         this.killAuraCheck = killAuraCheck;
     }
 
-    @EventHandler
+    @EventHandler(ignoreCancelled = true)
     public void onEntityDamage(EntityDamageByEntityEvent event) {
         if (!(event.getDamager() instanceof Player)) return;
         killAuraCheck.handleAttack((Player) event.getDamager(), event.getEntity(), plugin.getServerTick());
