@@ -44,11 +44,20 @@ Built with **performance, reliability, and detection accuracy** in mind, OBSIDIA
 ## 🚧 Development Status
 
 ![Development](https://img.shields.io/badge/BUILD-EARLY_DEVELOPMENT-8B5CF6?style=flat-square)
-![Release](https://img.shields.io/badge/RELEASE-NOT_YET_AVAILABLE-6D28D9?style=flat-square)
 
 OBSIDIAN is currently under development.
 
 Supported Minecraft versions, server software, installation instructions, commands, and permissions will be announced once confirmed.
+
+## 📦 Latest Version
+
+[![Latest Release](https://img.shields.io/github/v/release/mlodywilkuuu/obsydianantycheat?style=for-the-badge&color=8B5CF6&label=LATEST%20VERSION)](https://github.com/mlodywilkuuu/obsydianantycheat/releases/latest)
+
+**[⬇️ Download the latest version](https://github.com/mlodywilkuuu/obsydianantycheat/releases/latest)**
+
+[View all versions and release notes](https://github.com/mlodywilkuuu/obsydianantycheat/releases)
+
+The badge and download link automatically point to the newest published GitHub Release.
 
 ## 🌐 Official Socials
 
@@ -64,7 +73,7 @@ Follow OBSIDIAN for updates, announcements, previews, and release news.
 
 Have an idea or found a problem?
 
-Open a GitHub Issue and share your feedback. Suggestions and contributions are welcome.
+Open a [GitHub Issue](https://github.com/mlodywilkuuu/obsydianantycheat/issues) and share your feedback. Suggestions and contributions are welcome.
 
 ## 📄 License
 
