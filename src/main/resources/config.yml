@@ -14,3 +14,11 @@ checks:
     confirmations: 2
     confirmation-window-seconds: 10
     # Alert-only. No automatic punishments are performed.
+  reach:
+    enabled: true
+    # Conservative horizontal center-distance threshold in blocks.
+    # Increase this on high-latency servers; validate with real players first.
+    max-distance: 3.6
+    required-hits: 3
+    evidence-window-seconds: 5
+    # Alert-only. This heuristic does not account for every latency/knockback case.
