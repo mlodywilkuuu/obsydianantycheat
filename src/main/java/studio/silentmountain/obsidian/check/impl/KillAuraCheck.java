@@ -7,7 +7,6 @@ import java.util.Map;
 import java.util.Queue;
 import java.util.Set;
 import java.util.UUID;
-import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import studio.silentmountain.obsidian.ObsidianAntiCheat;
 import studio.silentmountain.obsidian.alert.AlertManager;
@@ -28,12 +27,12 @@ public final class KillAuraCheck implements Check {
     }
 
     @Override public String getName() { return "KillAura"; }
-    @Override public String getDescription() { return "Repeated multi-target hits within one server tick"; }
+    @Override public String getDescription() { return "Repeated multi-player hits within one server tick"; }
     @Override public boolean isEnabled() {
         return plugin.getConfig().getBoolean("checks.killaura.enabled", true);
     }
 
-    public void handleAttack(Player attacker, Entity target, long tick) {
+    public void handleAttack(Player attacker, Player target, long tick) {
         if (!isEnabled() || attacker == null || target == null || attacker.equals(target)) return;
         UUID id = attacker.getUniqueId();
         HitWindow window = windows.get(id);
@@ -42,11 +41,21 @@ public final class KillAuraCheck implements Check {
             windows.put(id, window);
         }
         if (window.tick != tick) {
-            evaluate(attacker, window);
             window.tick = tick;
             window.targets.clear();
         }
         window.targets.add(target.getUniqueId());
+    }
+
+    /** Evaluates completed tick windows from the main server thread. */
+    public void tick(long currentTick) {
+        for (Map.Entry<UUID, HitWindow> entry : windows.entrySet()) {
+            HitWindow window = entry.getValue();
+            if (window.tick >= currentTick || window.targets.isEmpty()) continue;
+            Player attacker = plugin.getServer().getPlayer(entry.getKey());
+            if (attacker != null && attacker.isOnline()) evaluate(attacker, window);
+            window.targets.clear();
+        }
     }
 
     private void evaluate(Player attacker, HitWindow window) {
