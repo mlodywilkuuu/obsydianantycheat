@@ -43,8 +43,8 @@ public final class KillAuraCheck implements Check {
         }
         if (window.tick != tick) {
             evaluate(attacker, window);
-            window = new HitWindow(tick);
-            windows.put(id, window);
+            window.tick = tick;
+            window.targets.clear();
         }
         window.targets.add(target.getUniqueId());
     }
@@ -72,7 +72,7 @@ public final class KillAuraCheck implements Check {
     public void clear(Player player) { windows.remove(player.getUniqueId()); }
 
     private static final class HitWindow {
-        private final long tick;
+        private long tick;
         private final Set<UUID> targets = new HashSet<UUID>();
         private final Queue<Long> confirmations = new LinkedList<Long>();
         private HitWindow(long tick) { this.tick = tick; }
