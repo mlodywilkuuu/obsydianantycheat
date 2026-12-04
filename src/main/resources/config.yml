@@ -1,0 +1,14 @@
+# OBSIDIAN configuration
+# Created and developed by Silent Mountain.
+
+settings:
+  prefix: "&8[&5OBSIDIAN&8] &7"
+  debug: false
+
+alerts:
+  enabled: true
+  permission: "obsidian.alerts"
+
+# Checks are deliberately disabled until they have been implemented
+# and validated against supported server versions.
+checks: {}
