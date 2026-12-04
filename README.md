@@ -1,54 +1,50 @@
 # 🟣 OBSIDIAN
 
-\<p align="center">
-&#x20; \<strong>ADVANCED MINECRAFT ANTICHEAT\</strong>\<br/>
-&#x20; \<sub>Intelligent protection for fair Minecraft gameplay.\</sub>
-\</p>
+### ADVANCED MINECRAFT ANTICHEAT
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8B5CF6?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8B5CF6?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge&logo=minecraft&logoColor=white](https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge\&logo=minecraft\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge](https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge)" />
-\</p>
+*Intelligent protection for fair Minecraft gameplay.*
+
+![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-8B5CF6?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge&logo=minecraft&logoColor=white)
+![Type](https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge)
 
 ---
 
-## ✦ About the Project
+## ✦ About OBSIDIAN
 
-**OBSIDIAN** is an advanced Minecraft AntiCheat project focused on identifying suspicious player behaviour and protecting multiplayer servers.
+**OBSIDIAN** is a Minecraft AntiCheat project focused on identifying suspicious player behaviour and protecting multiplayer servers.
 
-Designed with **performance, reliability, and detection accuracy** in mind, OBSIDIAN aims to provide server administrators with powerful tools to maintain fair gameplay.
+Built with **performance, reliability, and detection accuracy** in mind, OBSIDIAN aims to help server administrators maintain fair gameplay.
 
-## ⚔️ Detection Systems
+## ⚔️ Planned Detection Systems
 
-The following detection systems are planned:
+| Detection | Description |
+|:---|:---|
+| `KillAura` | Suspicious combat behaviour |
+| `Reach` | Abnormal attack distance |
+| `Fly` | Unauthorized flight |
+| `Speed` | Abnormal movement speed |
+| `AutoClicker` | Suspicious clicking patterns |
+| `NoFall` | Suspicious fall-damage behaviour |
+| `Scaffold` | Automated block placement |
+| `Velocity` | Suspicious knockback behaviour |
+| `Jesus` | Unauthorized movement on liquids |
+| `Timer` | Abnormal game timing |
 
-| Detection     | Description                      |
-| :------------ | :------------------------------- |
-| `KillAura`    | Suspicious combat behaviour      |
-| `Reach`       | Abnormal attack distance         |
-| `Fly`         | Unauthorized flight              |
-| `Speed`       | Abnormal movement speed          |
-| `AutoClicker` | Suspicious clicking patterns     |
-| `NoFall`      | Suspicious fall-damage behaviour |
-| `Scaffold`    | Automated block placement        |
-| `Velocity`    | Suspicious knockback behaviour   |
-| `Jesus`       | Unauthorized movement on liquids |
-| `Timer`       | Abnormal game timing             |
+> **Note:** These are planned checks. Not all features are implemented yet.
 
-\<sub>Planned checks are not necessarily implemented yet. Features will be documented as development progresses.\</sub>
+## 🛡️ Project Goals
 
-## 🛡️ Key Objectives
-
-- **Detection Accuracy** — minimize false positives.
-- **Performance** — keep server resource usage in mind.
-- **Configuration** — provide flexible settings for administrators.
-- **Staff Alerts** — deliver useful information about suspicious activity.
-- **Continuous Development** — improve detection methods over time.
+- 🎯 Accurate detection with fewer false positives.
+- ⚡ Efficient performance and low server overhead.
+- ⚙️ Flexible configuration for administrators.
+- 🔔 Clear alerts for server staff.
+- 🔧 Continuous development and improvement.
 
 ## 🚧 Development Status
 
-\<p>   \<img src="[https://img.shields.io/badge/Development-Active-8B5CF6?style=flat-square](https://img.shields.io/badge/Development-Active-8B5CF6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Release-Coming%20Soon-6D28D9?style=flat-square](https://img.shields.io/badge/Release-Coming%20Soon-6D28D9?style=flat-square)" /> \</p>
+![Development](https://img.shields.io/badge/BUILD-EARLY_DEVELOPMENT-8B5CF6?style=flat-square)
+![Release](https://img.shields.io/badge/RELEASE-NOT_YET_AVAILABLE-6D28D9?style=flat-square)
 
 OBSIDIAN is currently under development.
 
@@ -56,15 +52,19 @@ Supported Minecraft versions, server software, installation instructions, comman
 
 ## 🌐 Official Socials
 
-Follow OBSIDIAN for development updates, announcements, previews, and release information.
+Follow OBSIDIAN for updates, announcements, previews, and release news.
 
-\<p align="center">   \<a href="[https://www.instagram.com/silentmountainstudio/](https://www.instagram.com/silentmountainstudio/)">     \<img src="[https://img.shields.io/badge/INSTAGRAM-Follow%20Us-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-Follow%20Us-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL](https://www.facebook.com/profile.php?id=61596807077016\&locale=pl_PL)">     \<img src="[https://img.shields.io/badge/FACEBOOK-Follow%20Us-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/FACEBOOK-Follow%20Us-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://discord.gg/St2nCmn7VT](https://discord.gg/St2nCmn7VT)">     \<img src="[https://img.shields.io/badge/DISCORD-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/DISCORD-Join%20Community-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \</a> \</p>
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW_US-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/silentmountainstudio/)
+
+[![Facebook](https://img.shields.io/badge/FACEBOOK-FOLLOW_US-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL)
+
+[![Discord](https://img.shields.io/badge/DISCORD-JOIN_COMMUNITY-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/St2nCmn7VT)
 
 ## 🤝 Feedback & Contributions
 
-Have a suggestion or found a problem?
+Have an idea or found a problem?
 
-Feel free to open a GitHub Issue. Feedback, ideas, and contributions are welcome.
+Open a GitHub Issue and share your feedback. Suggestions and contributions are welcome.
 
 ## 📄 License
 
@@ -72,7 +72,4 @@ License information will be published once finalized.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>OBSIDIAN\</strong>\<br/>
-&#x20; \<sub>Minecraft AntiCheat Project · 2026\</sub>
-\</p>
+*OBSIDIAN · Minecraft AntiCheat · 2026*
