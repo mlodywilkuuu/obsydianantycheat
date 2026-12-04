@@ -1,119 +1,78 @@
-🛡️ OBSIDIAN
+# 🟣 OBSIDIAN
 
-<p align="center">
-  <strong>NO CHEAT. NO MERCY.</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>ADVANCED MINECRAFT ANTICHEAT\</strong>\<br/>
+&#x20; \<sub>Intelligent protection for fair Minecraft gameplay.\</sub>
+\</p>
 
-<p align="center">
-  An ambitious Minecraft AntiCheat project focused on detecting unfair gameplay, protecting servers, and keeping PvP fair.
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8B5CF6?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-8B5CF6?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge&logo=minecraft&logoColor=white](https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge\&logo=minecraft\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge](https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge)" />
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-IN%20DEVELOPMENT-7B2CFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GAME-MINECRAFT-333333?style=for-the-badge&logo=minecraft" />
-  <img src="https://img.shields.io/badge/TYPE-ANTICHEAT-5B2B82?style=for-the-badge" />
-</p>
+---
 
-⚔️ About OBSIDIAN
+## ✦ About the Project
 
-OBSIDIAN is a Minecraft AntiCheat project designed to help server owners identify suspicious player behavior and fight cheating.
+**OBSIDIAN** is an advanced Minecraft AntiCheat project focused on identifying suspicious player behaviour and protecting multiplayer servers.
 
-Our goal is to create a reliable, configurable, and performance-conscious protection system for Minecraft servers.
+Designed with **performance, reliability, and detection accuracy** in mind, OBSIDIAN aims to provide server administrators with powerful tools to maintain fair gameplay.
 
-We believe every player deserves fair gameplay.
+## ⚔️ Detection Systems
 
-🔍 Planned Detection Systems
+The following detection systems are planned:
 
-The following checks are planned for development:
+| Detection     | Description                      |
+| :------------ | :------------------------------- |
+| `KillAura`    | Suspicious combat behaviour      |
+| `Reach`       | Abnormal attack distance         |
+| `Fly`         | Unauthorized flight              |
+| `Speed`       | Abnormal movement speed          |
+| `AutoClicker` | Suspicious clicking patterns     |
+| `NoFall`      | Suspicious fall-damage behaviour |
+| `Scaffold`    | Automated block placement        |
+| `Velocity`    | Suspicious knockback behaviour   |
+| `Jesus`       | Unauthorized movement on liquids |
+| `Timer`       | Abnormal game timing             |
 
-Detection
+\<sub>Planned checks are not necessarily implemented yet. Features will be documented as development progresses.\</sub>
 
-Description
+## 🛡️ Key Objectives
 
-KillAura
+- **Detection Accuracy** — minimize false positives.
+- **Performance** — keep server resource usage in mind.
+- **Configuration** — provide flexible settings for administrators.
+- **Staff Alerts** — deliver useful information about suspicious activity.
+- **Continuous Development** — improve detection methods over time.
 
-Suspicious combat behavior
+## 🚧 Development Status
 
-Reach
+\<p>   \<img src="[https://img.shields.io/badge/Development-Active-8B5CF6?style=flat-square](https://img.shields.io/badge/Development-Active-8B5CF6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Release-Coming%20Soon-6D28D9?style=flat-square](https://img.shields.io/badge/Release-Coming%20Soon-6D28D9?style=flat-square)" /> \</p>
 
-Abnormally long attack distance
+OBSIDIAN is currently under development.
 
-Fly
+Supported Minecraft versions, server software, installation instructions, commands, and permissions will be announced once confirmed.
 
-Unauthorized flight
+## 🌐 Official Socials
 
-Speed
+Follow OBSIDIAN for development updates, announcements, previews, and release information.
 
-Abnormal movement speed
+\<p align="center">   \<a href="[https://www.instagram.com/silentmountainstudio/](https://www.instagram.com/silentmountainstudio/)">     \<img src="[https://img.shields.io/badge/INSTAGRAM-Follow%20Us-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-Follow%20Us-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL](https://www.facebook.com/profile.php?id=61596807077016\&locale=pl_PL)">     \<img src="[https://img.shields.io/badge/FACEBOOK-Follow%20Us-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/FACEBOOK-Follow%20Us-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://discord.gg/St2nCmn7VT](https://discord.gg/St2nCmn7VT)">     \<img src="[https://img.shields.io/badge/DISCORD-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/DISCORD-Join%20Community-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \</a> \</p>
 
-AutoClicker
+## 🤝 Feedback & Contributions
 
-Suspicious clicking patterns
+Have a suggestion or found a problem?
 
-NoFall
+Feel free to open a GitHub Issue. Feedback, ideas, and contributions are welcome.
 
-Suspicious fall-damage prevention
+## 📄 License
 
-Scaffold
+License information will be published once finalized.
 
-Automated block placement
+---
 
-Velocity
-
-Suspicious knockback modification
-
-Jesus
-
-Unauthorized movement on liquids
-
-Timer
-
-Abnormal game timing
-
-These are planned features, not a claim that every detection is currently implemented.
-
-🛡️ Our Goals
-
-Detect suspicious gameplay behavior.
-
-Reduce false positives.
-
-Keep server performance in mind.
-
-Provide useful alerts for server administrators.
-
-Build a configurable detection system.
-
-Continuously improve detection quality.
-
-🚧 Development Status
-
-OBSIDIAN is currently in development.
-
-Features, supported server versions, compatibility, and installation instructions will be documented as development progresses.
-
-📱 Follow OBSIDIAN
-
-Stay up to date with development, announcements, previews, and releases.
-
-<p align="center">
-  <a href="https://www.instagram.com/silentmountainstudio/">Instagram</a> •
-  <a href="https://www.facebook.com/profile.php?id=61596807077016&locale=pl_PL">Facebook</a> •
-  <a href="https://discord.gg/St2nCmn7VT">Discord</a>
-</p>
-
-🤝 Contributing
-
-Suggestions, bug reports, and contributions are welcome.
-
-Please open an issue to report a problem or suggest an improvement.
-
-📜 License
-
-License information will be added when the project's licensing is decided.
-
-<p align="center">
-  <strong>OBSIDIAN</strong><br/>
-  THE SHIELD AGAINST CHEATERS.<br/><br/>
-  <em>NO CHEAT. NO MERCY.</em>
-</p>
+\<p align="center">
+&#x20; \<strong>OBSIDIAN\</strong>\<br/>
+&#x20; \<sub>Minecraft AntiCheat Project · 2026\</sub>
+\</p>
