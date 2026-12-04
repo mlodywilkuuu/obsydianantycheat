@@ -9,6 +9,7 @@ import org.bukkit.scheduler.BukkitTask;
 import studio.silentmountain.obsidian.alert.AlertManager;
 import studio.silentmountain.obsidian.check.CheckManager;
 import studio.silentmountain.obsidian.check.impl.KillAuraCheck;
+import studio.silentmountain.obsidian.check.impl.ReachCheck;
 import studio.silentmountain.obsidian.listener.CombatListener;
 import studio.silentmountain.obsidian.violation.ViolationManager;
 
@@ -18,6 +19,7 @@ public final class ObsidianAntiCheat extends JavaPlugin {
     private ViolationManager violationManager;
     private AlertManager alertManager;
     private KillAuraCheck killAuraCheck;
+    private ReachCheck reachCheck;
     private long serverTick;
     private BukkitTask tickTask;
 
@@ -29,8 +31,11 @@ public final class ObsidianAntiCheat extends JavaPlugin {
         alertManager = new AlertManager(this);
         checkManager = new CheckManager();
         killAuraCheck = new KillAuraCheck(this, violationManager, alertManager);
+        reachCheck = new ReachCheck(this, violationManager, alertManager);
         checkManager.register(killAuraCheck);
-        getServer().getPluginManager().registerEvents(new CombatListener(this, killAuraCheck), this);
+        checkManager.register(reachCheck);
+        getServer().getPluginManager().registerEvents(
+                new CombatListener(this, killAuraCheck, reachCheck), this);
         tickTask = getServer().getScheduler().runTaskTimer(this, new Runnable() {
             @Override public void run() {
                 serverTick++;
@@ -39,7 +44,7 @@ public final class ObsidianAntiCheat extends JavaPlugin {
         }, 1L, 1L);
         if (getCommand("obsidian") != null) getCommand("obsidian").setExecutor(this);
         getLogger().info("OBSIDIAN 1.0.0 enabled. Created by Silent Mountain.");
-        getLogger().info("KillAura heuristic active in alert-only mode. No automatic punishments.");
+        getLogger().info("KillAura and Reach heuristics active in alert-only mode. No automatic punishments.");
     }
 
     @Override
@@ -71,6 +76,7 @@ public final class ObsidianAntiCheat extends JavaPlugin {
             sender.sendMessage(getPrefix() + color("&7Developer: &fSilent Mountain"));
             sender.sendMessage(getPrefix() + color("&7Registered checks: &f" + checkManager.getChecks().size()));
             sender.sendMessage(getPrefix() + color("&7KillAura: " + (killAuraCheck.isEnabled() ? "&aenabled" : "&cdisabled")));
+            sender.sendMessage(getPrefix() + color("&7Reach: " + (reachCheck.isEnabled() ? "&aenabled" : "&cdisabled")));
             sender.sendMessage(getPrefix() + color("&7Punishments: &cdisabled"));
             return true;
         }
