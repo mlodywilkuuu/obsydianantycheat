@@ -32,7 +32,10 @@ public final class ObsidianAntiCheat extends JavaPlugin {
         checkManager.register(killAuraCheck);
         getServer().getPluginManager().registerEvents(new CombatListener(this, killAuraCheck), this);
         tickTask = getServer().getScheduler().runTaskTimer(this, new Runnable() {
-            @Override public void run() { serverTick++; }
+            @Override public void run() {
+                serverTick++;
+                killAuraCheck.tick(serverTick);
+            }
         }, 1L, 1L);
         if (getCommand("obsidian") != null) getCommand("obsidian").setExecutor(this);
         getLogger().info("OBSIDIAN 1.0.0 enabled. Created by Silent Mountain.");
