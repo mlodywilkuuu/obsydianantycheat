@@ -20,7 +20,9 @@ public final class CombatListener implements Listener {
     @EventHandler(ignoreCancelled = true)
     public void onEntityDamage(EntityDamageByEntityEvent event) {
         if (!(event.getDamager() instanceof Player)) return;
-        killAuraCheck.handleAttack((Player) event.getDamager(), event.getEntity(), plugin.getServerTick());
+        if (!(event.getEntity() instanceof Player)) return;
+        killAuraCheck.handleAttack((Player) event.getDamager(), (Player) event.getEntity(),
+                plugin.getServerTick());
     }
 
     @EventHandler
