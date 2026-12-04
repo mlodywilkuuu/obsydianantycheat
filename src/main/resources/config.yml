@@ -1,14 +1,16 @@
-# OBSIDIAN configuration
+# OBSIDIAN 1.0.0 configuration
 # Created and developed by Silent Mountain.
-
 settings:
   prefix: "&8[&5OBSIDIAN&8] &7"
   debug: false
-
 alerts:
   enabled: true
   permission: "obsidian.alerts"
-
-# Checks are deliberately disabled until they have been implemented
-# and validated against supported server versions.
-checks: {}
+  format: "&8[&5OBSIDIAN&8] &d%player% &7may be using &c%check% &8(&fVL %vl%&8)"
+checks:
+  killaura:
+    enabled: true
+    targets-per-tick: 3
+    confirmations: 2
+    confirmation-window-seconds: 10
+    # Alert-only. No automatic punishments are performed.
