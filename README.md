@@ -4,6 +4,8 @@
 
 *Intelligent protection for fair Minecraft gameplay.*
 
+**Created and developed by [Silent Mountain](https://www.instagram.com/silentmountainstudio/).**
+
 ![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-8B5CF6?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-MINECRAFT-24202E?style=for-the-badge&logo=minecraft&logoColor=white)
 ![Type](https://img.shields.io/badge/TYPE-ANTICHEAT-6D28D9?style=for-the-badge)
@@ -12,7 +14,7 @@
 
 ## ✦ About OBSIDIAN
 
-**OBSIDIAN** is a Minecraft AntiCheat project focused on identifying suspicious player behaviour and protecting multiplayer servers.
+**OBSIDIAN** is a Minecraft AntiCheat project created and developed by **[Silent Mountain](https://www.instagram.com/silentmountainstudio/)**. The project focuses on identifying suspicious player behaviour and protecting multiplayer servers.
 
 Built with **performance, reliability, and detection accuracy** in mind, OBSIDIAN aims to help server administrators maintain fair gameplay.
 
@@ -61,7 +63,7 @@ The badge and download link automatically point to the newest published GitHub R
 
 ## 🌐 Official Socials
 
-Follow OBSIDIAN for updates, announcements, previews, and release news.
+Follow OBSIDIAN and Silent Mountain for updates, announcements, previews, and release news.
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW_US-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/silentmountainstudio/)
 
@@ -80,5 +82,7 @@ Open a [GitHub Issue](https://github.com/mlodywilkuuu/obsydianantycheat/issues) 
 License information will be published once finalized.
 
 ---
+
+**OBSIDIAN** is a project by [Silent Mountain](https://www.instagram.com/silentmountainstudio/).
 
 *OBSIDIAN · Minecraft AntiCheat · 2026*
